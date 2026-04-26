@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Product Hunter AI",
+  "version": "1.0",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["*://*.daraz.pk/*", "*://*.ebay.com/*", "*://*.aliexpress.com/*"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.daraz.pk/*", "*://*.ebay.com/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "options_page": "options.html"
+}
